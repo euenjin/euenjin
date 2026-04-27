@@ -21,10 +21,8 @@ Check out my [Portfolio Website](https://portfolio-eunjin-eugene-ahn.vercel.app/
 ---
 
 ## 🌐 Connect with Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://portfolio-eunjin-eugene-ahn.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eunjin-eugene-ahn/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/euenjin)
+
 
 ---
 
